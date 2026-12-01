@@ -1,3 +1,9 @@
+[![make.fun bounty](https://make.fun/badge/tiny-checkers-01.svg)](https://make.fun/bounty/tiny-checkers-01)
+![rank](https://make.fun/badge/tiny-checkers-01/caser0425/tiny-checkers/rank.svg)
+![reward](https://make.fun/badge/tiny-checkers-01/caser0425/tiny-checkers/reward.svg)
+
+Entered in the make.fun bounty: https://make.fun/bounty/tiny-checkers-01
+
 # Tiny King
 
 A checkers engine in at most 4 KB of Python, entered in make.fun's
